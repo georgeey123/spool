@@ -1,7 +1,5 @@
 # Spool
 
-**Watch an 80 GB video on a laptop with 10 GB free.**
-
 Spool is a small localhost streaming proxy for macOS. Give it a direct
 HTTP(S) link or a torrent/magnet link and it streams the video straight into
 [IINA](https://iina.io), so you can start watching in seconds without
