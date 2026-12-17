@@ -11,14 +11,10 @@ downloading the whole file first.
   ahead of the playhead and discarded once played, so disk use stays flat for
   the whole film.
 
-> **Status:** v0.3, working and used day to day. Built in public; see the
-> [Changelog](#changelog) and [Roadmap](#roadmap).
-
 ---
 
 ## Contents
 
-- [Motivation](#motivation)
 - [What it does](#what-it-does)
 - [Quick start](#quick-start)
 - [Usage](#usage)
@@ -37,28 +33,9 @@ downloading the whole file first.
 
 ---
 
-## Motivation
-
-I had an ~80 GB video and ~10 GB of free SSD space. The obvious options all
-failed:
-
-| Option | Why it failed |
-| --- | --- |
-| Download, then play | The file is 8× larger than the free space |
-| Download with a bounded cache | Still can't hold the whole film to watch end to end |
-| A torrent client's "stream while downloading" | Still keeps every downloaded piece on disk until the disk fills |
-| Open the link in the player directly | Works for some links, but gives no control over headers, redirects, containers, or torrents |
-
-The constraint was **disk**, not RAM or bandwidth. A video player only needs the
-bytes it is about to play, so the answer was to fetch exactly those bytes on
-demand and throw them away afterwards. TCP already delivers bytes in order,
-so sequential playback works naturally, and HTTP `Range` requests make seeking
-possible.
-
 The project started as a design conversation (memory-mapped files and virtual
 memory tricks were the first idea) and narrowed into a pass-through proxy. It
-later grew torrent support with a bounded rolling cache. The full history is in
-[docs/PLAN.md](docs/PLAN.md).
+later grew torrent support with a bounded rolling cache.
 
 ## What it does
 
