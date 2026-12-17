@@ -1,0 +1,8 @@
+.scala-build/
+.bsp/
+.metals/
+.bloop/
+target/
+*.class
+.DS_Store
+bridge/node_modules/

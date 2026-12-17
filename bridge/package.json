@@ -1,0 +1,21 @@
+{
+  "name": "spool-torrent-bridge",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "WebTorrent-to-HTTP bridge for Spool with a bounded rolling piece cache",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node webtorrent-bridge.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "webtorrent": "3.0.21"
+  },
+  "files": [
+    "webtorrent-bridge.mjs",
+    "lib/"
+  ]
+}
